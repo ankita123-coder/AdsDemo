@@ -17,8 +17,9 @@ class Spalshactivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
-        InterstitialAdManager.initialize(this)
-        startActivity(Intent(this@Spalshactivity, MainActivity::class.java))
-        finish()
+        InterstitialAdManager.showSplashAdThenOpen(
+            this@Spalshactivity,
+            Intent(this@Spalshactivity, MainActivity::class.java)
+        )
     }
 }
