@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "545929631578",
+    "project_id": "mykotlintutorial",
+    "storage_bucket": "mykotlintutorial.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:545929631578:android:66f6f0fd0927f1fe248563",
+        "android_client_info": {
+          "package_name": "com.example.mykotlintutorial"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtiXE3EVDt9ob3SQYaJeh6r0zVsuMKv6w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
